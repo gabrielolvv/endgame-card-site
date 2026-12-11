@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de Privacidade · valorecap</title>
+  <meta name="description" content="Como o valorecap trata dados pessoais: o que guarda, por quanto tempo, quem vê e como apagar.">
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="alternate" hreflang="en" href="en/privacy.html">
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="./">valo<span>recap</span></a>
+      <nav aria-label="Principal">
+        <a href="./">Início</a>
+        <a href="termos.html">Termos</a>
+        <a href="privacidade.html" aria-current="page">Privacidade</a>
+        <a href="en/privacy.html" hreflang="en" lang="en">English</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo" class="wrap narrow doc">
+    <h1>Política de Privacidade</h1>
+    <p class="updated">Última atualização: 11 de dezembro de 2026</p>
+
+    <p>Esta Política explica como o valorecap, bot de Discord que gera recaps de partidas de Valorant, trata dados pessoais, em conformidade com a Lei Geral de Proteção de Dados (Lei nº 13.709/2018, “LGPD”). O controlador dos dados é Gabriel de Oliveira Alves (“nós”).</p>
+
+    <div class="notice">
+      <p><strong>Resumo</strong></p>
+      <ul>
+        <li>Só aparece nos recaps quem vinculou a conta e aceitou o aviso de visibilidade.</li>
+        <li>Guardamos pouco: os IDs do Discord, o identificador da conta Riot, a data do aceite e a sua preferência de zoeira.</li>
+        <li>Não guardamos as partidas nem o seu nome. Eles são usados só para gerar o card e descartados em seguida.</li>
+        <li><code>/desvincular</code> apaga os seus dados na hora. Remover o bot apaga os dados do servidor inteiro.</li>
+        <li>Não vendemos dados, não mostramos anúncios e este site não usa cookies.</li>
+      </ul>
+    </div>
+
+    <nav class="toc" aria-label="Seções">
+      <ol>
+        <li><a href="#dados">Dados que guardamos</a></li>
+        <li><a href="#temporarios">Dados usados só na hora</a></li>
+        <li><a href="#nao-coletamos">O que não coletamos</a></li>
+        <li><a href="#finalidades">Para que usamos e base legal</a></li>
+        <li><a href="#quem-ve">Quem vê os recaps</a></li>
+        <li><a href="#compartilhamento">Com quem compartilhamos</a></li>
+        <li><a href="#internacional">Transferência internacional</a></li>
+        <li><a href="#retencao">Por quanto tempo guardamos</a></li>
+        <li><a href="#direitos">Seus direitos</a></li>
+        <li><a href="#seguranca">Segurança</a></li>
+        <li><a href="#menores">Crianças e adolescentes</a></li>
+        <li><a href="#site">Este site</a></li>
+        <li><a href="#mudancas">Mudanças nesta Política</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="dados">1. Dados que guardamos</h2>
+    <h3>Quando você vincula a sua conta (<code>/vincular</code>)</h3>
+    <ul>
+      <li>o seu ID de usuário no Discord e o ID do servidor em que você vinculou;</li>
+      <li>o identificador da sua conta Riot (PUUID), obtido pelo login oficial da Riot (Riot Sign On);</li>
+      <li>a data e a hora em que você aceitou o aviso de visibilidade;</li>
+      <li>a sua preferência de prêmios negativos (<code>/zoeira on</code> ou <code>/zoeira off</code>).</li>
+    </ul>
+    <h3>Quando um administrador configura o servidor</h3>
+    <ul>
+      <li>o ID do servidor, o ID do canal dos recaps e o plano do servidor (gratuito ou pago).</li>
+    </ul>
+    <h3>Quando um recap é postado</h3>
+    <ul>
+      <li>o ID da partida e o ID do servidor, para não postar a mesma partida duas vezes;</li>
+      <li>os IDs do canal e da mensagem do recap.</li>
+    </ul>
+    <p>Esses registros de recap não contêm nome, estatísticas nem identificador de nenhum jogador.</p>
+    <p><strong>Fase atual:</strong> nos testes fechados, o vínculo é simulado. Em vez do seu identificador Riot real, guardamos o de uma conta fictícia que você escolhe, e nenhum dado real da Riot Games é usado.</p>
+
+    <h2 id="temporarios">2. Dados usados só na hora</h2>
+    <p>Para montar um recap, buscamos e usamos por alguns segundos, sem guardar:</p>
+    <ul>
+      <li><strong>os dados da partida encerrada</strong>, obtidos da API oficial da Riot Games (placar, mapa, abates, dano, créditos gastos, plantas e desarmes da spike);</li>
+      <li><strong>o seu nome de exibição no Discord</strong>, que é o nome que aparece no card. Não usamos o seu Riot ID.</li>
+    </ul>
+    <p>A partida que a Riot Games devolve traz dados de todos os participantes, inclusive de quem não usa o valorecap. Usamos esses dados apenas para calcular os prêmios e o placar do seu time (por exemplo, quem caiu primeiro em cada round). <strong>Dados de quem não vinculou a conta naquele servidor nunca são exibidos nem guardados.</strong></p>
+    <p>Para processar os recaps em fila, guardamos temporariamente os IDs do servidor e da partida, que são apagados quando a tarefa termina. Os registros técnicos (logs) do bot podem conter IDs de servidor e de partida para diagnóstico de falhas e são mantidos por no máximo 30 dias.</p>
+
+    <h2 id="nao-coletamos">3. O que não coletamos</h2>
+    <ul>
+      <li>a sua senha da Riot ou do Discord: o login acontece no site da Riot, não no bot;</li>
+      <li>o seu e-mail, telefone ou endereço;</li>
+      <li>o conteúdo das mensagens do servidor: o bot não lê as conversas;</li>
+      <li>qualquer dado durante a partida: só olhamos partidas já encerradas.</li>
+    </ul>
+
+    <h2 id="finalidades">4. Para que usamos e base legal</h2>
+    <table>
+      <thead><tr><th scope="col">Finalidade</th><th scope="col">Base legal (LGPD)</th></tr></thead>
+      <tbody>
+        <tr><td>Exibir as suas estatísticas e prêmios nos recaps do servidor</td><td>Consentimento (art. 7º, I), dado ao aceitar o aviso do <code>/vincular</code> e revogável a qualquer momento</td></tr>
+        <tr><td>Guardar o canal dos recaps e evitar posts repetidos</td><td>Execução do serviço solicitado (art. 7º, V)</td></tr>
+        <tr><td>Registros técnicos para segurança e correção de falhas</td><td>Legítimo interesse (art. 7º, IX)</td></tr>
+      </tbody>
+    </table>
+    <p>Não usamos os seus dados para publicidade, perfilamento ou venda, nem para criar ranking ou MMR alternativos.</p>
+
+    <h2 id="quem-ve">5. Quem vê os recaps</h2>
+    <p>Os cards são postados em um canal do servidor em que você vinculou a conta e ficam visíveis para quem tem acesso àquele canal. Como qualquer mensagem do Discord, eles podem ser vistos, copiados ou compartilhados por essas pessoas.</p>
+
+    <h2 id="compartilhamento">6. Com quem compartilhamos</h2>
+    <ul>
+      <li><strong>Discord</strong>: é onde o bot funciona e onde os cards são postados (<a href="https://discord.com/privacy">política de privacidade do Discord</a>).</li>
+      <li><strong>Riot Games</strong>: fornece o login (Riot Sign On) e os dados das partidas (<a href="https://www.riotgames.com/pt-br/privacy-notice">aviso de privacidade da Riot</a>).</li>
+      <li><strong>Provedores de infraestrutura</strong> que hospedam o bot e o banco de dados, apenas para operá-los, sob obrigação de confidencialidade.</li>
+      <li><strong>Autoridades</strong>, quando a lei exigir.</li>
+    </ul>
+    <p>Não vendemos nem alugamos dados pessoais.</p>
+
+    <h2 id="internacional">7. Transferência internacional</h2>
+    <p>O Discord e a Riot Games processam dados em servidores fora do Brasil, principalmente nos Estados Unidos. Os provedores de infraestrutura do valorecap também podem estar fora do Brasil. Essas transferências ocorrem nos termos do art. 33 da LGPD.</p>
+
+    <h2 id="retencao">8. Por quanto tempo guardamos</h2>
+    <ul>
+      <li><strong>Vínculo e preferência de zoeira:</strong> até você usar <code>/desvincular</code>, até o bot sair do servidor ou até você pedir a exclusão.</li>
+      <li><strong>Configuração do servidor e registros de recap:</strong> enquanto o bot estiver no servidor. Quando ele é removido, apagamos tudo o que era daquele servidor.</li>
+      <li><strong>Logs técnicos:</strong> até 30 dias.</li>
+      <li><strong>Cards já postados:</strong> ficam no canal do Discord como qualquer mensagem e podem ser apagados pela moderação do servidor. Se você quiser que apaguemos os cards em que aparece, peça pelo contato abaixo.</li>
+    </ul>
+
+    <h2 id="direitos">9. Seus direitos</h2>
+    <p>Pela LGPD (art. 18), você pode pedir a confirmação de que tratamos seus dados, o acesso a eles, a correção, a anonimização ou a exclusão, a portabilidade, informações sobre compartilhamento e a revogação do consentimento.</p>
+    <ul>
+      <li><strong>Revogar o consentimento e apagar seus dados:</strong> use <code>/desvincular</code> em cada servidor. O efeito é imediato.</li>
+      <li><strong>Prêmios negativos:</strong> use <code>/zoeira off</code>.</li>
+      <li><strong>Demais pedidos:</strong> escreva para <a href="mailto:gabrieloliv.dev@gmail.com">gabrieloliv.dev@gmail.com</a>. Respondemos em até 15 dias.</li>
+    </ul>
+    <p>Você também pode apresentar reclamação à Autoridade Nacional de Proteção de Dados (<a href="https://www.gov.br/anpd">ANPD</a>).</p>
+
+    <h2 id="seguranca">10. Segurança</h2>
+    <p>Usamos conexões criptografadas com o Discord e com a Riot Games. A chave de acesso à API da Riot Games fica apenas no servidor, nunca no código. O acesso ao banco de dados é restrito a quem opera o valorecap. Nenhum sistema é totalmente seguro; se houver um incidente que possa trazer risco relevante a você, avisaremos você e a ANPD, como exige a lei.</p>
+
+    <h2 id="menores">11. Crianças e adolescentes</h2>
+    <p>O valorecap segue a idade mínima exigida pelo Discord e pela Riot Games. Não coletamos intencionalmente dados de quem está abaixo dessa idade. Se você souber de um caso assim, avise a gente e apagaremos os dados.</p>
+
+    <h2 id="site">12. Este site</h2>
+    <p>Este site não usa cookies, analytics nem fontes ou scripts de terceiros. Ele é hospedado no GitHub Pages, que pode registrar dados técnicos de acesso, como o endereço IP, conforme a <a href="https://docs.github.com/pt/site-policy/privacy-policies/github-general-privacy-statement">declaração de privacidade do GitHub</a>.</p>
+
+    <h2 id="mudancas">13. Mudanças nesta Política</h2>
+    <p>Podemos atualizar esta Política. A data no topo da página indica a versão em vigor. Se uma mudança ampliar o uso dos seus dados, pediremos um novo consentimento antes.</p>
+
+    <h2 id="contato">14. Contato</h2>
+    <p>Controlador: Gabriel de Oliveira Alves. Canal para assuntos de privacidade: <a href="mailto:gabrieloliv.dev@gmail.com">gabrieloliv.dev@gmail.com</a>.</p>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <nav aria-label="Rodapé">
+        <a href="./">Início</a>
+        <a href="termos.html">Termos de Uso</a>
+        <a href="en/privacy.html" hreflang="en" lang="en">English</a>
+      </nav>
+      <p class="legal" lang="en">valorecap isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p>
+    </div>
+  </footer>
+</body>
+</html>

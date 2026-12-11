@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>valorecap: o recap zoeiro das partidas do seu squad</title>
+  <meta name="description" content="Bot de Discord que posta um card com prêmios e zoeira depois de cada partida de Valorant que o seu squad joga junto. Só aparece quem vinculou a conta.">
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="alternate" hreflang="en" href="en/">
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="./">valo<span>recap</span></a>
+      <nav aria-label="Principal">
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#comandos">Comandos</a>
+        <a href="termos.html">Termos</a>
+        <a href="privacidade.html">Privacidade</a>
+        <a href="en/" hreflang="en" lang="en">English</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo" class="wrap">
+    <section class="hero">
+      <span class="pill">Protótipo em testes fechados</span>
+      <h1>Acabou a partida? O squad ganha um recap.</h1>
+      <p class="lead">O valorecap é um bot de Discord. Quando duas ou mais pessoas do servidor jogam Valorant juntas, ele posta no canal um card com o placar, prêmios engraçados e uma frase de zoeira.</p>
+      <figure>
+        <img class="card-shot" src="assets/card-exemplo.png" width="1200" height="675"
+             alt="Exemplo de card: vitória por 13 a 11 em Ascent, com os prêmios MVP do squad, Clutch do jogo, Rei do first blood, Mão de vaca, Carregador de spike, Desarmador, Primeiro a cair e Fantasma, cada um com o nome de quem ganhou e o número que justificou.">
+        <figcaption>Card de exemplo, gerado com dados simulados.</figcaption>
+      </figure>
+    </section>
+
+    <section aria-labelledby="como-funciona">
+      <h2 id="como-funciona">Como funciona</h2>
+      <ol class="steps">
+        <li>
+          <h3>Um admin adiciona o bot</h3>
+          <p>E escolhe com <code>/canal</code> onde os recaps vão sair.</p>
+        </li>
+        <li>
+          <h3>Cada jogador vincula a conta</h3>
+          <p>Com <code>/vincular</code>, depois de ler e aceitar o aviso de que seus dados de partida ficarão visíveis para o servidor.</p>
+        </li>
+        <li>
+          <h3>O squad joga</h3>
+          <p>O bot só olha partidas já encerradas. Nada acontece durante o jogo.</p>
+        </li>
+        <li>
+          <h3>O card aparece no canal</h3>
+          <p>Uma vez por partida. Quer de novo? <code>/recap</code> gera o da última partida na hora.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section aria-labelledby="privacidade-primeiro">
+      <h2 id="privacidade-primeiro">Só aparece quem quis aparecer</h2>
+      <div class="notice">
+        <p><strong>Quem não vinculou a conta nunca é citado.</strong> Nem nome, nem estatística. Se você jogou com alguém que não usa o bot, essa pessoa simplesmente não existe no card.</p>
+        <p>O vínculo será feito pelo login oficial da Riot (Riot Sign On), e o bot nunca vê a sua senha. Nesta fase de testes, o vínculo é simulado e nenhum dado real da Riot é usado. Você pode sair quando quiser com <code>/desvincular</code>, e os seus dados são apagados na hora.</p>
+      </div>
+      <p>Também não mostramos estatísticas de adversários, não calculamos ranking ou MMR alternativos e não damos nenhuma informação durante a partida. Os detalhes estão na <a href="privacidade.html">Política de Privacidade</a>.</p>
+    </section>
+
+    <section aria-labelledby="premios">
+      <h2 id="premios">Os prêmios</h2>
+      <p>Calculados só entre quem vinculou a conta e jogou no mesmo time. Prêmio sem candidato não aparece.</p>
+      <ul class="awards">
+        <li><strong>MVP do squad</strong><span>Maior pontuação média por round (ACS).</span></li>
+        <li><strong>Clutch do jogo</strong><span>Venceu o round sozinho contra o maior número de adversários.</span></li>
+        <li><strong>Rei do first blood</strong><span>Mais rounds abertos com o primeiro abate.</span></li>
+        <li><strong>Mão de vaca</strong><span>Mais dano por crédito gasto.</span></li>
+        <li><strong>Carregador de spike</strong><span>Mais plantas da spike.</span></li>
+        <li><strong>Desarmador</strong><span>Mais spikes desarmadas.</span></li>
+        <li class="neg"><strong>Primeiro a cair</strong><span>Mais rounds como a primeira morte. Prêmio negativo.</span></li>
+        <li class="neg"><strong>Fantasma</strong><span>Menor participação nos abates do time. Prêmio negativo.</span></li>
+      </ul>
+      <p class="muted">Não curte ser zoado? Com <code>/zoeira off</code> você nunca recebe prêmio negativo, e ele não é repassado para outra pessoa.</p>
+    </section>
+
+    <section aria-labelledby="comandos">
+      <h2 id="comandos">Comandos</h2>
+      <table class="commands">
+        <thead><tr><th scope="col">Comando</th><th scope="col">O que faz</th></tr></thead>
+        <tbody>
+          <tr><td><code>/vincular</code></td><td>Mostra o aviso de visibilidade dos dados e vincula a sua conta depois que você aceita.</td></tr>
+          <tr><td><code>/desvincular</code></td><td>Remove o vínculo e apaga os seus dados deste servidor.</td></tr>
+          <tr><td><code>/canal</code></td><td>Define o canal dos recaps. Só admin do servidor.</td></tr>
+          <tr><td><code>/recap</code></td><td>Gera o recap da última partida do squad.</td></tr>
+          <tr><td><code>/zoeira on|off</code></td><td>Liga ou desliga os prêmios negativos para você.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section aria-labelledby="status">
+      <h2 id="status">Status e preço</h2>
+      <p>O valorecap está em testes fechados com dados simulados, enquanto aguarda a aprovação da Riot Games para usar a API oficial. Sempre haverá um plano gratuito. Hoje, tudo é gratuito.</p>
+      <p>Quer testar no seu servidor? Escreva para <a href="mailto:gabrieloliv.dev@gmail.com">gabrieloliv.dev@gmail.com</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <nav aria-label="Rodapé">
+        <a href="termos.html">Termos de Uso</a>
+        <a href="privacidade.html">Política de Privacidade</a>
+        <a href="en/" hreflang="en" lang="en">English</a>
+      </nav>
+      <p class="legal" lang="en">valorecap isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>valorecap: a playful recap of your squad's matches</title>
+  <meta name="description" content="Discord bot that posts a card with awards and banter after every Valorant match your squad plays together. Only players who linked their account ever appear.">
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="alternate" hreflang="pt-BR" href="../">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="./">valo<span>recap</span></a>
+      <nav aria-label="Main">
+        <a href="#how-it-works">How it works</a>
+        <a href="#commands">Commands</a>
+        <a href="terms.html">Terms</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="../" hreflang="pt-BR" lang="pt-BR">Português</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content" class="wrap">
+    <section class="hero">
+      <span class="pill">Prototype in closed testing</span>
+      <h1>Match over? Your squad gets a recap.</h1>
+      <p class="lead">valorecap is a Discord bot. When two or more people from the same server play Valorant together, it posts a card to the server's channel with the score, playful awards and a line of friendly banter.</p>
+      <figure>
+        <img class="card-shot" src="../assets/card-exemplo.png" width="1200" height="675"
+             alt="Example card, in Portuguese: a 13 to 11 win on Ascent, with awards for squad MVP, clutch of the game, first blood king, best damage per credit, spike planter, defuser, first to die and ghost, each showing the player's name and the number behind it.">
+        <figcaption>Example card generated from simulated data. The bot currently speaks Brazilian Portuguese.</figcaption>
+      </figure>
+    </section>
+
+    <section aria-labelledby="how-it-works">
+      <h2 id="how-it-works">How it works</h2>
+      <ol class="steps">
+        <li>
+          <h3>An admin adds the bot</h3>
+          <p>And picks the recap channel with <code>/canal</code>.</p>
+        </li>
+        <li>
+          <h3>Each player links their account</h3>
+          <p>With <code>/vincular</code>, after reading and accepting a notice that their match data will be visible to the server.</p>
+        </li>
+        <li>
+          <h3>The squad plays</h3>
+          <p>The bot only looks at finished matches. Nothing happens during the game.</p>
+        </li>
+        <li>
+          <h3>The card shows up</h3>
+          <p>Once per match. Want it again? <code>/recap</code> posts the latest one on demand.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section aria-labelledby="privacy-first">
+      <h2 id="privacy-first">Only people who opted in ever appear</h2>
+      <div class="notice">
+        <p><strong>Players who haven't linked their account are never shown.</strong> No name, no stats. If you played with someone who doesn't use the bot, they simply aren't on the card.</p>
+        <p>Linking will use the official Riot Sign On, so the bot never sees your password. During closed testing, linking is simulated and no real Riot data is used. You can leave at any time with <code>/desvincular</code>, and your data is deleted immediately.</p>
+      </div>
+      <p>We also never show opponents' stats, never calculate alternative rankings or MMR, and never provide information during a match. Details are in the <a href="privacy.html">Privacy Policy</a>.</p>
+    </section>
+
+    <section aria-labelledby="awards">
+      <h2 id="awards">The awards</h2>
+      <p>Computed only among linked players on the same team. An award with no eligible player is not shown.</p>
+      <ul class="awards">
+        <li><strong>Squad MVP</strong><span>Highest average combat score (ACS).</span></li>
+        <li><strong>Clutch of the game</strong><span>Won a round alone against the most opponents.</span></li>
+        <li><strong>First blood king</strong><span>Most rounds opened with the first kill.</span></li>
+        <li><strong>Penny pincher</strong><span>Most damage per credit spent.</span></li>
+        <li><strong>Spike carrier</strong><span>Most spike plants.</span></li>
+        <li><strong>Defuser</strong><span>Most spike defuses.</span></li>
+        <li class="neg"><strong>First to fall</strong><span>Most rounds as the first death. Negative award.</span></li>
+        <li class="neg"><strong>Ghost</strong><span>Lowest share of the team's kills. Negative award.</span></li>
+      </ul>
+      <p class="muted">Not into being teased? With <code>/zoeira off</code> you never get a negative award, and it is not passed on to someone else.</p>
+    </section>
+
+    <section aria-labelledby="commands">
+      <h2 id="commands">Commands</h2>
+      <table class="commands">
+        <thead><tr><th scope="col">Command</th><th scope="col">What it does</th></tr></thead>
+        <tbody>
+          <tr><td><code>/vincular</code></td><td>Shows the data visibility notice and links your account once you accept it.</td></tr>
+          <tr><td><code>/desvincular</code></td><td>Unlinks your account and deletes your data for this server.</td></tr>
+          <tr><td><code>/canal</code></td><td>Sets the recap channel. Server admins only.</td></tr>
+          <tr><td><code>/recap</code></td><td>Posts the recap of the squad's latest match.</td></tr>
+          <tr><td><code>/zoeira on|off</code></td><td>Turns negative awards on or off for you.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section aria-labelledby="status">
+      <h2 id="status">Status and pricing</h2>
+      <p>valorecap is in closed testing with simulated data while it awaits Riot Games' approval to use the official API. There will always be a free plan. Today, everything is free.</p>
+      <p>Want to try it on your server? Email <a href="mailto:gabrieloliv.dev@gmail.com">gabrieloliv.dev@gmail.com</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <nav aria-label="Footer">
+        <a href="terms.html">Terms of Service</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="../" hreflang="pt-BR" lang="pt-BR">Português</a>
+      </nav>
+      <p class="legal">valorecap isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p>
+    </div>
+  </footer>
+</body>
+</html>
