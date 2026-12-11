@@ -1,6 +1,6 @@
-# valorecap-site
+# endgame-card-site
 
-Site público do valorecap: página inicial, Termos de Uso e Política de Privacidade, em português e
+Site público do Endgame Card: página inicial, Termos de Uso e Política de Privacidade, em português e
 inglês. HTML e CSS puros, sem build, sem cookies e sem requisições a terceiros.
 
 | Página | Português | Inglês |
@@ -39,6 +39,6 @@ Space Grotesk e Inter, ambas sob a SIL Open Font License, com as licenças em `a
 
 ## Aviso legal
 
-valorecap isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone
+Endgame Card isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone
 officially involved in producing or managing Riot Games properties. Riot Games, and all associated
 properties are trademarks or registered trademarks of Riot Games, Inc.
