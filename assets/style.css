@@ -40,8 +40,9 @@ a:hover { text-decoration-thickness: 2px; }
 
 /* Topo */
 .top { border-bottom: 1px solid var(--line); }
-.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 68px; flex-wrap: wrap; }
-.brand { font: 700 22px/1 var(--display); color: var(--text); text-decoration: none; letter-spacing: -0.01em; }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 68px; padding-block: 12px; flex-wrap: wrap; }
+.brand { display: inline-flex; align-items: center; gap: 0.35em; font: 700 22px/1 var(--display); color: var(--text); text-decoration: none; letter-spacing: -0.01em; }
+.brand img { display: block; }
 .brand span { color: var(--yellow); }
 .top nav { display: flex; gap: 20px; flex-wrap: wrap; font-size: 15px; }
 .top nav a { color: var(--muted); text-decoration: none; }

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="108 118 808 808">
+  <!-- Ícone do Endgame Card: um card piscando. Só formas próprias, nada da Riot. -->
+  <rect x="108" y="118" width="808" height="808" rx="180" fill="#14111d"/>
+  <g transform="translate(512 512) scale(1.2) translate(-488 -516)">
+  <!-- card de trás -->
+  <rect x="312" y="270" width="400" height="510" rx="56" fill="#b48cff" transform="rotate(-17 512 780)"/>
+  <!-- card da frente -->
+  <g transform="rotate(9 512 780)">
+    <rect x="296" y="226" width="432" height="580" rx="60" fill="#14111d"/>
+    <rect x="312" y="242" width="400" height="548" rx="48" fill="#ffd23f"/>
+    <!-- olho aberto -->
+    <ellipse cx="426" cy="446" rx="36" ry="48" fill="#14111d"/>
+    <!-- piscada -->
+    <path d="M552 462 Q602 408 652 462" fill="none" stroke="#14111d" stroke-width="34" stroke-linecap="round"/>
+    <!-- sorriso de canto -->
+    <path d="M404 590 Q520 694 644 570" fill="none" stroke="#14111d" stroke-width="38" stroke-linecap="round"/>
+  </g>
+  </g>
+</svg>
